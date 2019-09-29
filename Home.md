@@ -28,7 +28,26 @@ Welcome to the home-guard wiki!
 
 - Range > 1MOhm (pitch black), 1.5kOhm (HIRoLab light)
 
+## WifiManager
+
+- [Library here](https://github.com/zhouhan0126/WIFIMANAGER-ESP32)
+- Fix library. See [this issue](https://github.com/zhouhan0126/WIFIMANAGER-ESP32/issues/22).
+
+## AWS
+
+- Setup free AWS account
+- Install AWSIoTPythonSDK python module. See [this issue](https://github.com/aws/aws-iot-device-sdk-python/issues/36).
+
+## IOT
+
+- IoT devices can communicate with the cloud via two communication protocols: HTTP and MQTT. HTTP only allows for publishing.
+- In MQTT, the device clients subscribe to a broker 
+- Install MQTT.fx downloading the deb file, then `sudo dpkg -i mqttfx-1.7.1-64bit.deb`
+- Setting up [ESP32 on AWS](https://www.youtube.com/watch?v=2y0w977q_yk)
+
+
 # Definitions
 
 - **Relative Humidity**: Ratio of density of water vapor on the air to the density of water vapor on the air in the condition where water vapor starts to condensate, eg. at 100% the wall starts to form dew. In lower temperatures, water vapor condensates easier.
 
+- **Captive portal**: Web page that users of the network have to access before getting connection granted.
