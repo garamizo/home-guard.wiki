@@ -41,8 +41,9 @@ Welcome to the home-guard wiki!
 ## IOT
 
 - IoT devices can communicate with the cloud via two communication protocols: HTTP and MQTT. HTTP only allows for publishing.
-- In MQTT, the device clients subscribe to a broker 
-- Install MQTT.fx downloading the deb file, then `sudo dpkg -i mqttfx-1.7.1-64bit.deb`
+- In MQTT, the device clients subscribe to a broker. This broker receives data and send to the subscribed clients. This data is then deleted. Therefore, we need a database service to hold historical data (eg. [InfluxDB](https://www.influxdata.com/) for timeseries data). Further, dashboard services can process the historical data into plots eg. [Plotly](https://plot.ly/).
+- MQTT.fx is a client server. Install MQTT.fx downloading the deb file, then `sudo dpkg -i mqttfx-1.7.1-64bit.deb`
+- [Mosquitto](https://mosquitto.org/) is a broker server, which you can install on a local machine. Or you can use Amazon AWS.
 - Setting up [ESP32 on AWS](https://www.youtube.com/watch?v=2y0w977q_yk)
 
 
